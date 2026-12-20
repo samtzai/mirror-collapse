@@ -1,0 +1,20 @@
+% La Sangre del Silicio — Cuadernillo de Jugadores (sin spoilers, A5)
+% Compilar: make jugadores   (XeLaTeX, 3 pasadas)
+\documentclass[10pt,twoside,openany]{book}
+\usepackage[jugadores]{espejo}
+\graphicspath{{./images/pdf/}{./images/}}
+\hypersetup{pdftitle={La Sangre del Silicio — Cuadernillo de Jugadores},pdfauthor={samtzai},
+  pdfsubject={Cuadernillo de jugadores sin spoilers · El Estuario, 2094}}
+\begin{document}
+\frontmatter
+\portada
+\input{chapters/j00_creditos}
+\mainmatter
+\input{chapters/j01_bienvenida}
+\input{chapters/j02_reglas_resumen}
+\input{chapters/j03_cuadrilla}
+\contraportada{%
+  {\uifont\bfseries\large\textcolor{Oxido}{CUADERNILLO DE JUGADORES · SIN SPOILERS}}\par\vspace{2mm}
+  Todo lo que necesita vuestra cuadrilla del Pilar 9 para sobrevivir setenta y dos horas en el Estuario: el mundo en una página, la referencia rápida de \emph{Dados de Riesgo}, las fichas de personaje, el Libro Mayor común y el Léxico de manos de Los Mudos.\par\vspace{2mm}
+  {\monofont\fontsize{6.2}{8}\selectfont\color{PetroleoOsc}3–4 JUGADORES + DIRECTOR · DADOS DE SEIS (d6) · CC BY-NC-SA 4.0 · samtzai}}
+\end{document}

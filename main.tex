@@ -1,0 +1,37 @@
+% La Sangre del Silicio — Libro del Director (edición completa, A5)
+% Compilar: make main   (XeLaTeX, 3 pasadas)
+\documentclass[10pt,twoside,openany]{book}
+\usepackage{espejo}
+\graphicspath{{./images/pdf/}{./images/}}
+\hypersetup{pdftitle={La Sangre del Silicio — Libro del Director},pdfauthor={samtzai},
+  pdfsubject={Juego de rol · El Colapso del Espejo · El Estuario, 2094}}
+\input{mapa_costa.tex}
+\begin{document}
+\frontmatter
+\portada
+\input{chapters/00_creditos}
+\mainmatter
+\parte{Parte I}{Ambientación}{El Colapso del Espejo, la economía del Riesgo Biológico y el Estuario en 2094.\\Sin spoilers: puede leerse libremente antes de jugar.}
+\input{chapters/01_colapso}
+\input{chapters/02_economia}
+\input{chapters/03_estuario}
+\input{chapters/04_vida}
+\input{chapters/05_facciones}
+\parte{Parte II}{Reglas del juego}{Dados de Riesgo: un sistema narrativo propio de d6\\donde tu dolor es la moneda y el silencio es una salida.}
+\input{chapters/06_reglas}
+\parte{Parte III}{La Aventura}{La Sangre del Silicio: setenta y dos horas, tres mareas\\y una mujer que nunca ha sido registrada por ninguna red.}
+\input{chapters/07_trasfondo}
+\input{chapters/08_acto1}
+\input{chapters/09_acto2}
+\input{chapters/10_acto3}
+\input{chapters/11_climax}
+\input{chapters/12_referencia}
+\input{chapters/13_pregenerados}
+\input{chapters/14_ayudas}
+\contraportada{%
+  {\uifont\bfseries\large\textcolor{Oxido}{NADIE TE PAGA POR LO QUE SABES}}\par\vspace{2mm}
+  2094. Las máquinas lo hacen todo y se están muriendo de hambre: llevan décadas alimentándose de su propio reflejo, y lo único que no pueden fabricar es lo que más duele. Por eso pagan. Por tu pánico, por tu duelo, por tu traición mejor ejecutada.\par\vspace{1.8mm}
+  Vosotros sois una cuadrilla de corsarios con el cerebro ya quemado, setenta y dos horas de plazo antes del desahucio y un encargo que lo arregla todo: bajar a los túneles de los Mudos y traer a una mujer que nunca ha sido registrada por ninguna red.\par\vspace{1.8mm}
+  Entregarla es sobrevivir. Protegerla es ser la presa más cara del Estuario.\par\vspace{3mm}
+  {\monofont\fontsize{6.2}{8}\selectfont\color{PetroleoOsc}JUEGO DE ROL NARRATIVO · 3–4 JUGADORES + DIRECTOR · 3–4 SESIONES · CC BY-NC-SA 4.0}}
+\end{document}
